@@ -3,6 +3,13 @@
 
 #include "Character.hpp"
 
+class Sorcerer : public Character {
+    public:
+        Sorcerer(string sorcererName, int sorcererHealth, int sorcererPower);
+        void attack() override;
+        void specialAttack();
+        void displayInfo();
+};
 
 
 #endif 
